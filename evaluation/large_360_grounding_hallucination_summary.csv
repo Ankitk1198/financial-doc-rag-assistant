@@ -1,0 +1,2 @@
+total_questions,evaluated_questions,abstained_questions,avg_grounding_score,avg_hallucination_rate,hallucination_label_rate
+1185,773,409,0.9906895213454076,0.0082496765847348,0.0129366106080207

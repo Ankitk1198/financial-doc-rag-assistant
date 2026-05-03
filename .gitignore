@@ -1,0 +1,32 @@
+# data folders
+data/raw_docs/
+data/cleaned_docs/
+data/chunks/
+data/embeddings/
+
+*/data/raw_docs/
+*/data/cleaned_docs/
+*/data/chunks/
+*/data/embeddings/
+
+# model/cache
+*.npy
+*.pkl
+*.joblib
+*.tmp
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# env
+.venv/
+env/
+.env
+
+# system
+.DS_Store
+Thumbs.db
